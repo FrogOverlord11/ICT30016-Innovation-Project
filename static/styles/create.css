@@ -1,0 +1,176 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+button,
+.btn {
+    background-color: #C0C0C0;
+    border: 1px solid #808080;
+    box-shadow: 1px 1px 0px #000000, -1px -1px 0px #ffffff;
+    padding: 5px 10px;
+    font-family: 'MS Sans Serif', sans-serif;
+    font-size: 14px;
+    color: black;
+    cursor: pointer;
+    outline: none;
+    margin: 2px;
+    display: inline-block;
+}
+
+button:hover,
+.btn:hover {
+    background-color: #A0A0A0;
+    box-shadow: 1px 1px 0px #ffffff, -1px -1px 0px #404040;
+}
+
+.window-titlebar,
+.menu-bar {
+    width: 100%;
+    padding: 5px;
+}
+
+main {
+    margin-left: 2px;
+}
+
+main form {
+    background-color: #C0C0C0;
+    border: 2px solid #808080;
+    padding: 10px;
+    margin: 0 auto;
+    box-shadow: 2px 2px #404040, -2px -2px #C0C0C0;
+}
+
+.form-group {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.form-column2 {
+    margin-left: 5%;
+}
+
+.qc-form input,
+.cc-form input,
+select {
+    background-color: #ffffff;
+    border: none;
+    box-shadow: 1px 1px 0px #000000, -1px -1px 0px #ffffff;
+    padding: 5px;
+    margin-left: 2%;
+    font-size: 14px;
+    width: 70%;
+}
+
+/* Radio Button Styling */
+input[type="radio"] {
+    appearance: none;
+    background-color: #C0C0C0;
+    width: 18px;
+    height: 18px;
+    margin-right: 5px;
+    position: relative;
+    cursor: pointer;
+}
+
+/* Checked state */
+input[type="radio"]:checked {
+    background-color: white;
+}
+
+/* Custom dot for checked radio */
+input[type="radio"]:checked::before {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 10px;
+    height: 10px;
+    background-color: #000080;
+    border-radius: 20%;
+}
+
+select {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="10" height="5" viewBox="0 0 10 5"><path fill="black" d="M0 0l5 5 5-5H0z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 5px center;
+    appearance: none;
+}
+
+select:focus {
+    outline: none;
+    box-shadow: inset 1px 1px 0px #808080, inset -1px -1px 0px #ffffff;
+}
+
+input[type="submit"],
+input[type="quick-gen"] {
+    padding: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 20%;
+    margin-top: 20px;
+}
+
+main {
+    float: left;
+    width: 60%;
+}
+
+.sidebar {
+    float: right;
+    width: 30%;
+    margin-right: 2px;
+}
+
+aside {
+    background-color: #ffffff;
+    border: 2px solid #808080;
+    padding: 10px;
+    margin: 0px 0px;
+    box-shadow: 2px 2px #404040, -2px -2px #C0C0C0;
+    box-sizing: border-box;
+    height: 500px;
+}
+
+h4 {
+    margin-bottom: 10px;
+}
+
+/* Media queries for responsiveness */
+@media (max-width: 1024px) {
+    main {
+        width: 100%;
+    }
+
+    .sidebar,
+    aside {
+        width: 100%;
+        margin-right: 0;
+        float: none;
+    }
+}
+
+@media (max-width: 768px) {
+
+    button,
+    .btn,
+    select,
+    input {
+        font-size: 12px;
+        padding: 5px;
+    }
+
+    input[type="submit"],
+    input[type="quick-gen"] {
+        width: 40%;
+    }
+
+    aside {
+        height: auto;
+    }
+}

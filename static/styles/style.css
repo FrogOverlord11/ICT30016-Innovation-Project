@@ -1,0 +1,211 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Tahoma", "Verdana", "Arial", sans-serif;
+    margin: 0;
+    height: 100vh;
+    background-color: #008080;
+}
+
+/* Taskbar styling */
+.taskbar {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: #C0C0C0;
+    padding: 2px;
+    height: 40px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    box-shadow: 0px -1px 3px #404040;
+    z-index: 10;
+}
+
+.start-btn {
+    background-color: #C0C0C0;
+    padding: 8px 18px;
+    box-shadow: inset 1px 1px #ffffff, inset -1px -1px #808080;
+    cursor: pointer;
+    font-family: "Tahoma", sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.nav-btn {
+    background-color: #C0C0C0;
+    padding: 7px 8px;
+    box-shadow: inset 1px 1px #ffffff, inset -1px -1px #808080;
+    text-decoration: none;
+    color: black;
+    font-family: "Tahoma", sans-serif;
+    font-size: 16px;
+    margin-right: 2px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+nav ul li {
+    display: inline-block;
+}
+
+/* Hover effect for buttons */
+.start-btn:hover,
+.nav-btn:hover {
+    background-color: #dcdcdc;
+    box-shadow: inset 1px 1px #dcdcdc, inset -1px -1px #404040;
+}
+
+/* Time display */
+.current-time {
+    margin-left: auto;
+    background-color: #C0C0C0;
+    padding: 7px 12px;
+    box-shadow: 1px 1px 0px #ffffff, -1px -1px 0px #808080;
+    font-size: 14px;
+}
+
+main {
+    margin-bottom: 50px;
+}
+
+/* Window Title Bar */
+.window-titlebar {
+    display: flex;
+    justify-content: space-between;
+    background-color: #000080;
+    padding: 5px;
+    margin-top: 15px;
+    border: 2px solid #808080;
+    height: 30px;
+    align-items: center;
+    box-shadow: 2px 2px #404040, -2px -2px #C0C0C0;
+}
+
+.window-title {
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    padding-left: 10px;
+}
+
+.window-controls {
+    display: flex;
+    align-items: center;
+}
+
+.window-controls div {
+    background-color: #C0C0C0;
+    border: 1px solid #808080;
+    padding-left: 5px;
+    box-shadow: inset 1px 1px #ffffff, inset -1px -1px #808080;
+    cursor: pointer;
+    margin-left: 1px;
+    height: 22px;
+    width: 22px;
+}
+
+/* Menu bar */
+.menu-bar {
+    display: flex;
+    justify-content: flex-start;
+    background-color: #C0C0C0;
+    border: 2px solid #808080;
+    box-shadow: 2px 2px #404040, -2px -2px #C0C0C0;
+    height: 20px;
+    padding: 0 2px;
+    margin-bottom: 0;
+}
+
+.menu-bar ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    align-items: center;
+}
+
+.menu-bar ul li {
+    padding: 0px 4px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-right: 1px;
+}
+
+/* Optional: hover effect for menu items */
+.menu-bar ul li:hover {
+    background-color: #dcdcdc;
+    box-shadow: inset 1px 1px #dcdcdc, inset -1px -1px #404040;
+}
+
+/* Media queries for responsive design */
+@media (max-width: 768px) {
+    .taskbar {
+        flex-wrap: wrap;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    nav ul.visible {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        bottom: 50px;
+        left: 0;
+        right: 0;
+        background-color: #C0C0C0;
+        padding: 10px;
+        box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+        z-index: 1000;
+    }
+
+    nav ul.visible li {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    nav ul.visible li a.nav-btn {
+        padding: 10px;
+        width: 100%;
+        text-align: left;
+        box-shadow: inset 1px 1px #ffffff, inset -1px -1px #808080;
+        background-color: #C0C0C0;
+        display: block;
+    }
+
+    .start-btn.active+nav ul {
+        display: flex;
+        position: absolute;
+        bottom: 40px;
+        background-color: #C0C0C0;
+        flex-direction: column;
+        width: 100%;
+        left: 0;
+        z-index: 1000;
+    }
+
+    .nav-btn {
+        padding: 7px 10px;
+        width: 100%;
+        text-align: left;
+    }
+
+    .current-time {
+        font-size: 12px;
+        padding: 5px 10px;
+    }
+}

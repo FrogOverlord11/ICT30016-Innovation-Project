@@ -1,0 +1,118 @@
+/* General Element Styling */
+.arrow {
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.hidden {
+    display: none;
+}
+
+main {
+    float: left;
+    width: 100%;
+}
+
+/* Window Title Bar and Menu Bar */
+.window-titlebar,
+.menu-bar,
+.window {
+    width: 95%;
+    margin-left: 5px;
+}
+
+/* Window Styling */
+.window {
+    background-color: #ffffff;
+    border: 2px solid #808080;
+    padding: 10px;
+    max-height: calc(100vh - 60px);
+    box-shadow: 2px 2px #404040, -2px -2px #C0C0C0;
+    box-sizing: border-box;
+    overflow: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Scrollable table container */
+.table-container {
+    flex-grow: 1;
+    max-height: 100%;
+}
+
+/* General Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: "MS Sans Serif", sans-serif;
+    table-layout: auto;
+}
+
+/* Table Header Styling */
+table thead th {
+    background-color: #C0C0C0;
+    color: black;
+    text-align: left;
+    padding: 8px;
+    border: 1px solid #808080;
+    font-weight: bold;
+    box-shadow: inset 1px 1px #ffffff, inset -1px -1px #808080;
+}
+
+/* Table Body Styling */
+table tbody td {
+    padding: 8px;
+    border: 1px solid #808080;
+    text-align: left;
+    vertical-align: top;
+    background-color: #FFFFFF;
+    box-shadow: inset 1px 1px #ffffff, inset -1px -1px #808080;
+}
+
+/* Alternating Row Colors for Better Readability */
+table tbody tr:nth-child(even) {
+    background-color: #F0F0F0;
+}
+
+/* Align First Column Center */
+table tbody td:first-child {
+    text-align: center;
+}
+
+/* Hover Effect for Rows */
+table tbody tr:hover {
+    background-color: #E0E0E0;
+}
+
+/* Ensure Long Text Wraps in Table Cells */
+table tbody td {
+    word-wrap: break-word;
+    white-space: normal;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+
+    .window,
+    .window-titlebar,
+    .menu-bar {
+        width: 100%;
+    }
+
+    table {
+        width: 100%;
+        table-layout: fixed;
+    }
+
+    table thead th,
+    table tbody td {
+        font-size: 12px;
+        padding: 6px;
+    }
+
+    .window p,
+    .window li {
+        font-size: 12px;
+        padding: 4px 0;
+    }
+}
